@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "device": "skv-s3-es3c28p-240x320",
+  "resolution": "240x320",
+  "version": "1.0",
+  "build": 100,
+  "available": false,
+  "firmware": null,
+  "sha256": null,
+  "size": null,
+  "description": "Initial OTA-enabled firmware"
+}
